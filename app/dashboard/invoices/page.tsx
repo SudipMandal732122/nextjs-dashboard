@@ -1,11 +1,3 @@
-<<<<<<< HEAD
-export default async function Page() {
-    // await new Promise((resolve) => setTimeout(resolve, 6000));
-    return(
-        <div>Invoices Page</div>
-    )
-};
-=======
 import Pagination from '@/app/ui/invoices/pagination';
 import Search from '@/app/ui/search';
 import Table from '@/app/ui/invoices/table';
@@ -46,4 +38,3 @@ export default async function Page( props: {
     </div>
   );
 }
->>>>>>> c1118368d1c0ecff05443b30086e91289f804100

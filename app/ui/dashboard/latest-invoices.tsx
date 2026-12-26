@@ -4,15 +4,10 @@ import Image from 'next/image';
 import { lusitana } from '@/app/ui/fonts';
 import { LatestInvoice } from '@/app/lib/definitions';
 import { fetchLatestInvoices } from '@/app/lib/data';
-<<<<<<< HEAD
-export default async function LatestInvoices() {
-  const latestInvoices= await fetchLatestInvoices();
-=======
 
 export default async function LatestInvoices() {
   const latestInvoices = await fetchLatestInvoices();
   
->>>>>>> c1118368d1c0ecff05443b30086e91289f804100
   return (
     
     <div className="flex w-full flex-col md:col-span-4">
